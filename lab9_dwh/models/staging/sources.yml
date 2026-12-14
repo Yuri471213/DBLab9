@@ -1,0 +1,20 @@
+version: 2
+
+sources:
+  - name: sales
+    schema: Sales
+    tables:
+      - name: SalesOrderHeader
+      - name: SalesOrderDetail
+      - name: Customer
+      - name: SalesTerritory
+  - name: production
+    schema: Production
+    tables:
+      - name: Product
+      - name: ProductSubcategory
+      - name: ProductCategory
+  - name: person
+    schema: Person
+    tables:
+      - name: Person

@@ -1,0 +1,10 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.env
+lab9_dwh/target/
+lab9_dwh/logs/
+lab9_dwh/dbt_packages/
+
+.vs/
+logs/
